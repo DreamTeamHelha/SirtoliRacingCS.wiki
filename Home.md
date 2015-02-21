@@ -12,5 +12,6 @@
 
 ## Suggestions
 
+* Génération aléatoire des circuits
 * Possibilité de créer une "partie locale", pour jouer en petit comité? (avec les fantômes des concurrents et l'évolution live du classement, éventuellement)
 * Un vrai portage Windows (phone) Store? :->
